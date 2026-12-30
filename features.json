@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Create AGENTS.md",
+        "status": "complete"
+    },
+    {
+        "name": "Initialize Git",
+        "status": "complete"
+    },
+    {
+        "name": "Create automated tests",
+        "status": "complete"
+    }
+]
